@@ -1,8 +1,11 @@
+import Ficha from './components/Ficha'
+import FormRegistro from './components/FormRegistro'
+
 function App() {
   return (
     <>
-      {/* De momento dejamos esto vacío, en la ACT6 montaremos la Ficha y el FormRegistro */}
-      <h1>mianimal</h1>
+      <Ficha />
+      <FormRegistro />
     </>
   )
 }
